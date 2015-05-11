@@ -111,5 +111,5 @@ If the Chain does not recognize your installed plugin then use the Edit Chains m
 * **Variable Tremolo** - vari-tremolo.ny
 
 ### Docs and Links
-
----
+ 
+Folder with documentation, most of which is reproduced here. Also internet links to authors project pages and a tribute page to David Sky, RIP.
