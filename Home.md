@@ -12,21 +12,6 @@ In addition, several types of audio entrainment methods are supported. These inc
 
 ---
 
-## Audacity Chains Installation
-
-Install all required plugins. Chains will not work without them.
-
-### Audacity Chains Locations 
-
- * Windows XP: Documents and Settings\<user name>\Application Data\Audacity\Chains
- * Windows Vista/Windows 7/Windows 8: Users\<user name>\AppData\Roaming\Audacity\Chains
- * OS X: ~/Library/Application Support/audacity/Chains
- * Linux: ~/.audacity-data/Chains
-
-If the Chain does not recognize your installed plugin then use the Edit Chains menu command (under File). Locate the Chain to edit and make not of the values in the Parameters field. Locate the plugin the Chain refers to and add the Parameters back in.
-
----
-
 ## Audacity Plugin Installation
 
 On Windows and OS X, place new Nyquist plugins in the "Plug-Ins" folder inside your Audacity installation folder and restart Audacity.
@@ -39,6 +24,21 @@ On Linux, place new Nyquist plugins in one of the following locations:
  * ~/.audacity-files/plug-ins which is a per-user directory for which super-user privileges are not required (Note: The .audacity-files folder is not created during installation so must be created manually)
  * in a Nyquist directory specified in the AUDACITY_PATH environment variable.
 Restart Audacity then new plugins will be visible in either the Effect, Analyze, or Generate menu depending on the Nyquist plugins defined type.
+
+---
+
+## Audacity Chains Installation
+
+Install all required plugins. Chains will not work without them.
+
+### Audacity Chains Locations 
+
+ * Windows XP: Documents and Settings\<user name>\Application Data\Audacity\Chains
+ * Windows Vista/Windows 7/Windows 8: Users\<user name>\AppData\Roaming\Audacity\Chains
+ * OS X: ~/Library/Application Support/audacity/Chains
+ * Linux: ~/.audacity-data/Chains
+
+If the Chain does not recognize your installed plugin then use the Edit Chains menu command (under File). Locate the Chain to edit and make not of the values in the Parameters field. Locate the plugin the Chain refers to and add the Parameters back in.
 
 ---
 
