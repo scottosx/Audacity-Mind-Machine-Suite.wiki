@@ -38,7 +38,7 @@ Install all required plugins in the Needed Plugins folder. Chains will not work 
  * OS X: ~/Library/Application Support/audacity/Chains
  * Linux: ~/.audacity-data/Chains
 
-If the Chain does not recognize your installed plugin then use the Edit Chains menu command (under File). Locate the Chain to edit and make note of the values in the Parameters field. Locate the plugin the Chain refers to and add the Parameters back in.
+Create a new folder and name it Chains if one doesn't already exist in the above location on your computer. If the Chain does not recognize your installed plugin then use the Edit Chains menu command (under File). Locate the Chain to edit and make note of the values in the Parameters field. Locate the plugin the Chain refers to and add the Parameters back in.
 
 ---
 
