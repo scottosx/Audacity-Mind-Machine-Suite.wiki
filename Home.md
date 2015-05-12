@@ -29,7 +29,7 @@ Restart Audacity then new plugins will be visible in either the Effect, Analyze,
 
 ## Audacity Chains Installation
 
-Install all required plugins. Chains will not work without them.
+Install all required plugins in the Needed Plugins folder. Chains will not work without them.
 
 ### Audacity Chains Locations 
 
