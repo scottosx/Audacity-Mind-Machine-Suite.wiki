@@ -1,5 +1,7 @@
 # Audacity Mind Machine Suite
 
+Audacity 2.1.0 which introduces great new features such as spectral editing is highly recommended. It is available at <http://web.audacityteam.org/>
+
 The Audacity Mind Machine Suite is a set of plugins, effect chains, and presets to create meditation sessions for light and sound mind machines.
 
 It provides the ability to create light control tracks for LED glasses. The 2 primary technologies, AudioStrobe and SpectraStrobe, are supported for controlling LEDs with sound tracks.
