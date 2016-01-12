@@ -46,6 +46,9 @@ Create a new folder and name it Chains if one doesn't already exist in the above
 
 ## List of Inclusions
 
+### Replacement Audacity Plugins
+* **Notch Filter** - this needed to be edited to expand the range to 20khz. Replace factory plugin with this one. Note: Audacity updates might overwrite this change.
+
 ### Audacity Mind Machine Suite
 * **Audacity Chains** - accessible from the File menu - Apply Chain - in Audacity.
  * **AVS High Pass**
